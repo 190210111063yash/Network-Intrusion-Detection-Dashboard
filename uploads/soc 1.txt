@@ -1,0 +1,77 @@
+For a SOC (Security Operations Center) beginner position interview, you should focus on the following areas:
+
+A Security Operations Center (SOC) analyst is the backbone of an organization's cybersecurity defense. To stay ahead of evolving threats, SOC analysts rely on powerful tools to detect, analyze, and mitigate cyber threats effectively.
+
+🔹 SIEM (Security Information & Event Management):
+ 📌 Splunk – Real-time log monitoring & correlation
+ 📌 IBM QRadar – AI-powered threat detection
+ 📌 ArcSight – Scalable security event management
+🔹 Endpoint Detection & Response (EDR):
+ 📌 CrowdStrike Falcon – AI-driven endpoint protection
+ 📌 Microsoft Defender for Endpoint – Integrated with Azure security
+ 📌 SentinelOne – Autonomous threat response
+🔹 Threat Intelligence Platforms (TIPs):
+ 📌 Recorded Future – Real-time threat intelligence
+ 📌 ThreatConnect – Intelligence-driven security operations
+ 📌 AlienVault OTX – Open-source threat sharing
+🔹 Network Traffic Analysis & IDS/IPS:
+ 📌 Zeek (Bro) – Network traffic monitoring
+ 📌 Suricata – High-performance intrusion detection
+ 📌 Snort – Signature-based threat detection
+🔹 Forensics & Incident Response:
+ 📌 Autopsy – Open-source digital forensics
+ 📌 Volatility – Memory forensics analysis
+ 📌 TheHive – Collaborative incident response platform
+🔹 SOAR (Security Orchestration, Automation, and Response):
+ 📌 Palo Alto Cortex XSOAR – Automated playbooks
+ 📌 Splunk SOAR (Phantom) – Threat response automation
+ 📌 Swimlane – Adaptive security operations
+🔹 Dark Web Monitoring:
+ 📌 Darktrace – AI-driven anomaly detection
+ 📌 Recorded Future Dark Web Monitoring – Tracks stolen credentials
+ 📌 IntSights – Dark web threat intelligence
+
+1. Basic Cybersecurity Concepts
+   CIA Triad (Confidentiality, Integrity, Availability)
+   Types of cyber threats (Malware, Phishing, Ransomware, DDoS, etc.)
+   Security controls (Preventive, Detective, Corrective)
+   Common attack vectors
+
+2. SOC Fundamentals
+  Role of a SOC team and its responsibilities
+  Tiers of a SOC team (L1, L2, L3)
+  Security Information and Event Management (SIEM) basics
+  Incident response process (Detection, Containment, Eradication, Recovery, Lessons Learned)
+
+3. SIEM and Log Analysis
+  What is SIEM? (Splunk, QRadar, ArcSight, etc.)
+  How to analyze logs (Windows Event Logs, Syslog, Firewall logs, IDS/IPS logs)
+  Common log sources (Endpoints, Servers, Firewalls, IDS/IPS)
+  Detecting anomalies and suspicious activities
+
+4. Networking & Protocols
+  OSI Model and TCP/IP Model
+  Common protocols: TCP, UDP, HTTP, HTTPS, DNS, FTP, SSH, SMTP
+  Network devices: Router, Firewall, IDS/IPS, Switch
+  Basic Packet Analysis using Wireshark
+
+5. Threat Intelligence & Indicators of Compromise (IoCs)
+  Understanding IoCs (Malicious IPs, Hashes, Domains, URLs)
+  Threat Intelligence sources (VirusTotal, AlienVault OTX, etc.)
+  MITRE ATT&CK Framework
+
+6. Endpoint Security
+  Antivirus & EDR (Endpoint Detection and Response)
+  Common malware types and how they behave
+  Sandboxing and Reverse Engineering basics
+
+7. Incident Handling & Response
+  Steps in incident handling
+  How to respond to phishing, malware, or unauthorized access incidents
+  Forensics basics (Memory analysis, File integrity monitoring)
+
+8. SOC Tools & Technologies
+  IDS/IPS (Snort, Suricata)
+  SIEM platforms (Splunk, QRadar)
+  EDR solutions (CrowdStrike, SentinelOne)
+  Packet capture and analysis tools (Wireshark, Zeek)

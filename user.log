@@ -1,0 +1,10 @@
+2026-07-05T07:51:36.901289-04:00 kali gnome-keyring-daemon[1108]: couldn't initialize slot with master password: The password or PIN is incorrect
+2026-07-05T09:09:22.620574-04:00 kali gnome-keyring-daemon[1108]: couldn't initialize slot with master password: The password or PIN is incorrect
+2026-07-05T09:43:08.836324-04:00 kali gnome-keyring-daemon[1108]: couldn't initialize slot with master password: The password or PIN is incorrect
+2026-07-05T09:53:50.170726-04:00 kali gnome-keyring-daemon[1108]: couldn't initialize slot with master password: The password or PIN is incorrect
+2026-07-05T10:14:29.859926-04:00 kali gnome-keyring-daemon[1108]: couldn't initialize slot with master password: The password or PIN is incorrect
+2026-07-05T11:49:26.247764-04:00 kali gnome-keyring-daemon[1108]: couldn't initialize slot with master password: The password or PIN is incorrect
+2026-07-05T13:36:15.054225-04:00 kali gnome-keyring-daemon[1108]: couldn't initialize slot with master password: The password or PIN is incorrect
+2026-07-05T13:36:42.330585-04:00 kali gvfsd-wsdd[197022]: Failed to spawn the wsdd daemon: Failed to execute child process “wsdd” (No such file or directory)
+2026-07-05T13:36:42.333240-04:00 kali gvfsd-network[197010]: Couldn't create directory monitor on wsdd:///. Error: Automount failed: Failed to spawn the underlying wsdd daemon.
+2026-07-05T14:19:58.252011-04:00 kali gnome-keyring-daemon[1108]: couldn't initialize slot with master password: The password or PIN is incorrect
